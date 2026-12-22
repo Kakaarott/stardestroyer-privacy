@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="StarDestroyer privacy policy: what the game stores, what it sends, and how to delete it.">
+<title>StarDestroyer privacy policy</title>
+<!-- The StarDestroyer privacy policy as one page with nothing loaded from anywhere else. GitHub Pages serves it
+     from the root of this repository. -->
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #120e0b; color: #f3e6c4; font: 16px/1.55 "Trebuchet MS", "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 18px 56px; }
+  h1 { margin: 8px 0 4px; font-size: 30px; line-height: 1.2; color: #e0a820; }
+  h2 { margin: 30px 0 8px; padding-top: 14px; border-top: 2px solid #3a3126; font-size: 20px; color: #e0a820; }
+  p, li { margin: 8px 0; }
+  ul { padding-left: 22px; }
+  a { color: #e0a820; word-break: break-word; }
+  b { color: #fff8e6; }
+  .updated { color: #b9a98c; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<h1>StarDestroyer privacy policy</h1>
+<p class="updated">Last updated: 22 December 2026 (version 0.7.30)</p>
+<p>StarDestroyer is an idle game for the web and for Android, made by Kakaarott. This page says what the game stores, what it sends, and how to delete it. The same text is served at <a href="https://kakaarott.github.io/stardestroyer-privacy/">https://kakaarott.github.io/stardestroyer-privacy/</a> and opens from <b>Menu, About &amp; Privacy</b> in the game.</p>
+<h2>In short</h2>
+<ul>
+  <li>Your game is saved on your own device.</li>
+  <li>The game asks for no name, email address, phone number, contacts, location, photos or files.</li>
+  <li>Online features (leaderboards and cloud save) are off until you turn them on. Turned on, they use an anonymous id, a nickname you choose, your scores and, for cloud save, a copy of your save.</li>
+  <li>You can delete everything the game holds about you online from inside the game, at any time.</li>
+  <li>The game is for players aged 13 and over.</li>
+</ul>
+<h2>What stays on your device</h2>
+<ul>
+  <li><b>Your save</b>: your fleet, progress, settings and records. In a browser it is in that browser's storage for the game's page. In the Android app it is in the app's private storage.</li>
+  <li><b>A backup of the save</b>, made once a day on the same device, and in the Android app a second copy of the save in the app's own folder. These exist so that a damaged save can be restored.</li>
+  <li><b>Online state</b>, only after you turn online features on: your anonymous sign-in, your nickname, your cloud code and the last copy of each leaderboard you looked at.</li>
+</ul>
+<p>None of this leaves the device unless you use the online features below, copy a backup code yourself, or your phone backs it up (next paragraph).</p>
+<p><b>Android backup.</b> If backups are turned on in your phone's settings, Android includes the app's copy of your save (one file) in your phone's own backup and in a phone-to-phone transfer, so a new phone can offer your fleet back. That backup belongs to your Google account and is handled by Google; the developer of the game cannot see it. Nothing else of the game's is backed up.</p>
+<h2>The time check</h2>
+<p>Timers in the game (time away, crafting, events) depend on the real time. To stop a moved device clock from cheating them, the game reads the time over HTTPS: from the site the game is served from, or, in the Android app and when the page is opened from a file, from a public address run by Cloudflare, with one run by Google as a fallback. This time check sends no game or user data: no id, no nickname, no score and no cookies. As with any request on the internet, the server that answers sees the IP address the request came from.</p>
+<h2>Online features, only if you turn them on</h2>
+<p>Leaderboards and cloud save are off when you first open the game, and the game sends nothing to the leaderboard server until you turn them on (in <b>Leaderboards</b>, in <b>Save backup</b>, or in <b>About &amp; Privacy</b>). They run on a database hosted by Supabase, a hosting company that stores it for the developer.</p>
+<p>When they are on, the game sends and the server stores:</p>
+<ul>
+  <li><b>An anonymous id.</b> The game signs in without a name, email address or password. The server gives the device a random id and a session, and records when the id was made and last used.</li>
+  <li><b>A nickname</b>, if you join the leaderboards. You type it yourself; other players see it. Do not use your real name. Nicknames with offensive words are refused.</li>
+  <li><b>Scores</b>, if you join the leaderboards: your best planet, your number of Recommissions, your event, Gauntlet and season scores (for the Gauntlet also the stage you had reached at each hour of the week), and the version of the game. Other players see your nickname, a four-character tag and your scores.</li>
+  <li><b>Cloud save data</b>, if you turn on cloud save: a copy of your save and its best planet and date, with the previous copy kept so one bad upload can be undone. It is stored under a 16-character cloud code that is made on your device; the server keeps only a scrambled form (a hash) of the code. Anyone who has your cloud code can restore or replace that save, so keep it to yourself.</li>
+</ul>
+<p>All of this travels encrypted (HTTPS). As with any request on the internet, the server sees the IP address the request came from; Supabase may keep it in its own logs for a limited time. The game does not use this data for advertising or profiling, and it is not sold or shared with anyone else.</p>
+<p>You can turn online features off again in <b>About &amp; Privacy</b>. The game then stops sending anything; what is already on the server stays until you delete it.</p>
+<h2>Notifications</h2>
+<p>Notifications are off until you turn them on in Settings, and exist only in the Android app. They are local: the app sets alarms on your phone and shows the notice itself. Nothing is sent to a server to deliver them, and there are no push messages.</p>
+<h2>Ads and purchases</h2>
+<p>The game can be played in full without watching an ad or buying anything. A version of the Android app may offer optional rewarded ads (you choose to watch one in return for a bonus) and in-app purchases. If the version you have shows neither, this section does not apply to you. Where they are offered:</p>
+<ul>
+  <li><b>Ads</b> are served by Google. To show an ad, Google's advertising software in the app uses your device's advertising ID and information about the device and the ad (such as the device model, a rough location derived from the IP address, and whether the ad was watched), under Google's own privacy policy. Where the law asks for it, the app asks for your consent first and gives you a way to change that choice later. You can reset or delete your advertising ID in your phone's settings. The game never shows an ad you did not ask for.</li>
+  <li><b>Purchases</b> are handled by Google Play. Google Play processes the payment; the developer never receives your card or bank details. The game receives a record of the purchase (which item, and a purchase reference from Google Play) so it can give you what you bought and restore it later, and keeps that with your save.</li>
+</ul>
+<h2>How long it is kept</h2>
+<ul>
+  <li>What is on your device stays until you reset the game, clear the app's or the site's data, or uninstall.</li>
+  <li>What is on the server stays until you delete it. Cloud saves and anonymous ids that have not been used for a long time (more than a year) may be removed to keep the database tidy.</li>
+</ul>
+<h2>Delete your data</h2>
+<ul>
+  <li><b>Everything online, in one step:</b> open <b>Menu, About &amp; Privacy</b> and tap <b>Delete all online data</b>. This removes your nickname and scores, every cloud save your device made (and the one under the cloud code on the device), and the anonymous id itself, then turns online features off. It cannot be undone.</li>
+  <li><b>Only the leaderboard entry:</b> Leaderboards, <b>Delete my leaderboard data</b>.</li>
+  <li><b>Only the cloud save:</b> Save backup, <b>Turn off</b>, which also deletes the cloud copy.</li>
+  <li><b>What is on your device:</b> Settings, <b>Reset progress</b>, or clear the app's data, or uninstall the app. In a browser, clear the site's data.</li>
+  <li><b>If you no longer have the game installed:</b> ask on the issue page below, giving the nickname and the tag shown after it on the leaderboard. Do not post a cloud code in public.</li>
+</ul>
+<h2>Children</h2>
+<p>The game is meant for players aged 13 and over and is not directed at younger children. It does not knowingly collect personal information from children under 13. If you believe a child has put personal information in a nickname, ask for it to be removed through the contact below.</p>
+<h2>Your rights</h2>
+<p>Depending on where you live, you may have the right to see, correct or delete the data held about you, or to object to its use. The delete button above does the deleting; for anything else, use the contact below. The game relies on your choice (turning online features on) to handle online data, and you can withdraw it at any time by turning them off and deleting the data.</p>
+<h2>Changes</h2>
+<p>When this policy changes, the date at the top changes and the new text ships with the next version of the game. The history of this page is public in the game's repository.</p>
+<h2>Contact</h2>
+<p>Questions and requests: open an issue at <a href="https://github.com/Kakaarott/stardestroyer-privacy/issues">https://github.com/Kakaarott/stardestroyer-privacy/issues</a>. The issue page is public, so do not post personal details or a cloud code there.</p>
+</main>
+</body>
+</html>
