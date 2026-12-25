@@ -23,7 +23,7 @@
 <body>
 <main>
 <h1>Orbital Breaker privacy policy</h1>
-<p class="updated">Last updated: 24 December 2026 (version 0.9.1)</p>
+<p class="updated">Last updated: 25 December 2026 (version 0.9.3)</p>
 <p>Orbital Breaker is an idle game for the web and for Android, made by Kakaarott. This page says what the game stores, what it sends, and how to delete it. The same text is served at <a href="https://kakaarott.github.io/stardestroyer-privacy/">https://kakaarott.github.io/stardestroyer-privacy/</a> and opens from <b>Menu, About &amp; Privacy</b> in the game.</p>
 <h2>In short</h2>
 <ul>
@@ -55,7 +55,8 @@
 <ul>
   <li><b>An anonymous id.</b> The game signs in without a name, email address or password. The server gives the device a random id and a session, and records when the id was made and last used.</li>
   <li><b>A nickname</b>, if you join the leaderboards. You type it yourself; other players see it. Do not use your real name. Nicknames with offensive words are refused.</li>
-  <li><b>Scores</b>, if you join the leaderboards: your best planet, your number of Recommissions, your event, Gauntlet and season scores (for the Gauntlet also the stage you had reached at each hour of the week), and the version of the game. Other players see your nickname, a four-character tag and your scores.</li>
+  <li><b>Scores</b>, if you join the leaderboards: your best planet, your number of Recommissions, your event, Gauntlet and season scores (for the Gauntlet also the stage you had reached at each hour of the week), and the version of the game. Other players see your nickname, a four-character tag and your scores. The server also keeps how long your best planet has been rising, to tell real scores from impossible ones, which are left out of the board.</li>
+  <li><b>Name reports</b>, if you or another player on the leaderboards reports a name: which anonymous id reported which, the reported name, board and score, and the time. Only the developer sees them. They are removed after 90 days, or at once when either player deletes their leaderboard data.</li>
   <li><b>Cloud save data</b>, if you turn on cloud save: a copy of your save and its best planet and date, with the previous copy kept so one bad upload can be undone. It is stored under a 16-character cloud code that is made on your device; the server keeps only a scrambled form (a hash) of the code. Anyone who has your cloud code can restore or replace that save, so keep it to yourself.</li>
 </ul>
 <p>All of this travels encrypted (HTTPS). As with any request on the internet, the server sees the IP address the request came from; Supabase may keep it in its own logs for a limited time. The game does not use this data for advertising or profiling, and it is not sold or shared with anyone else.</p>
